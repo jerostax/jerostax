@@ -23,6 +23,7 @@ A natural-language real estate search assistant, on fictional listings. [Live de
 
 - **Tool use and RAG:** Claude turns the question into SQL filters and vector search; cited listings are checked by code; streamed answers.
 - **Evals:** 15 code-graded cases run in CI, with cost and latency.
+- **MCP:** the same search exposed as a local MCP server, tested from Claude Code.
 
 Next.js 16 · TypeScript · Claude API · Voyage AI · PostgreSQL / pgvector · Zod
 
@@ -30,7 +31,7 @@ Next.js 16 · TypeScript · Claude API · Voyage AI · PostgreSQL / pgvector · 
 
 Sole developer. A game to learn multiplication tables, live on the web and tested on iPhone, not published on the app stores (private code).
 
-- Spaced repetition engine written as pure functions, 57 tests.
+- Spaced repetition engine written as pure functions, 64 tests.
 - Migrated from a PWA to a single codebase for iPhone, Android, and the web.
 
 React Native · Expo · TypeScript
