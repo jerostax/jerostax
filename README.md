@@ -3,7 +3,7 @@
 **Full-Stack JavaScript / TypeScript Developer** · React · Next.js · Node.js · Generative AI<br>
 Paris, France · Freelance, open to full-time roles and contracts
 
-🌐 [jeremy-geneste.com](https://jeremy-geneste.com/) · 💼 [LinkedIn](https://www.linkedin.com/in/jeremy-geneste/) · 📂 Public code: [jerostax/jeremy-geneste](https://github.com/jerostax/jeremy-geneste), the source of my site (Next.js 16, TypeScript, tests and required CI)
+🌐 [jeremy-geneste.com](https://jeremy-geneste.com/) · 💼 [LinkedIn](https://www.linkedin.com/in/jeremy-geneste/) · 📂 Public code: [home-search-ai](https://github.com/jerostax/home-search-ai) (Claude, RAG, evals) and [jeremy-geneste](https://github.com/jerostax/jeremy-geneste), the source of my site (Next.js 16, tests and required CI)
 
 Full-stack JavaScript developer since 2019: **5 years at an IT services company** (EdifiXio / Atos / Eviden) building business web applications for higher education, insurance, and services clients, now **freelancing**. I work from the UI down to the database: REST APIs, PostgreSQL, third-party integrations, technical SEO, and testing.
 
@@ -16,6 +16,24 @@ Sole developer of a Paris real estate agency's website, working directly with it
 - **Business integrations:** website inquiries flowing into the Apimo CRM again (blocked for 10 months); legally required fee and condominium disclosures, with rules as tested pure functions.
 - **SEO and performance:** server-rendered listings, metadata, and structured data; homepage reduced from 21 to 3.7 MB and mobile LCP from 88.7 to 4.0 s (PageSpeed Insights).
 - **Quality:** 21 isolated Playwright E2E tests (mock CRM, test database) and unit tests run before every PR.
+
+## 🔎 home-search-ai — personal project, Dec. 2026
+
+A natural-language real estate search assistant, on fictional listings. [Live demo](https://home-search-ai.vercel.app) (in French) · [Code](https://github.com/jerostax/home-search-ai)
+
+- **Tool use and RAG:** Claude turns the question into SQL filters and vector search; cited listings are checked by code; streamed answers.
+- **Evals:** 15 code-graded cases run in CI, with cost and latency.
+
+Next.js 16 · TypeScript · Claude API · Voyage AI · PostgreSQL / pgvector · Zod
+
+## 📱 Educational mobile game — prototype, since Nov. 2026
+
+Sole developer. A game to learn multiplication tables, live on the web and tested on iPhone, not published on the app stores (private code).
+
+- Spaced repetition engine written as pure functions, 57 tests.
+- Migrated from a PWA to a single codebase for iPhone, Android, and the web.
+
+React Native · Expo · TypeScript
 
 ## 🤖 AI website generation SaaS — personal project, since Jan. 2026
 
@@ -40,10 +58,10 @@ AI speeds things up; architecture and code quality remain my responsibility.
 
 | Area | Technologies |
 |---|---|
-| **Front end** | React, Next.js, TypeScript, JavaScript, Tailwind CSS, Angular, Ionic |
+| **Front end** | React, Next.js, React Native (Expo), TypeScript, JavaScript, Tailwind CSS, Angular, Ionic |
 | **Back end & data** | Node.js, Express, REST APIs, PostgreSQL, MongoDB, Prisma, Zod |
 | **Testing & quality** | Playwright, Vitest, GitHub Actions, pull request reviews |
 | **Cloud & integrations** | Vercel, Neon, Heroku, AWS, Salesforce, Jira, Apimo |
-| **AI** | Claude Code (agents, skills, hooks, MCP), Gemini API |
+| **AI** | Claude API (tool use), RAG (pgvector), evals, Gemini API, Claude Code (agents, skills, hooks, MCP) |
 
-> 🔒 Client and SaaS code is private. Happy to walk through the architecture and my contributions in an interview.
+> 🔒 Client, SaaS, and game code is private. Happy to walk through the architecture and my contributions in an interview.
